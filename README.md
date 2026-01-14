@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=sahaj-b&project=brainrot.nvim&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 # brainrot.nvim
 
 Vine boom when a new error appears. Phonk + dim overlay + meme image when you clear the last error.
